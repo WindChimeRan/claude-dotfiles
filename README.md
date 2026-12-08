@@ -27,11 +27,13 @@ Personal Claude Code configuration: slash commands, skills, and global config, s
 | `no-ai-slop` | Edit drafts sharper while keeping the writer's voice, or detect AI-slop without rewriting *(adapted from [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop), MIT)* |
 | `paper_rebuttal` | Strategic patterns for writing strong academic peer-review rebuttals |
 | `ponytail` | Lazy senior dev mode: the smallest change that fully solves the task *(adapted from [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail), MIT)* |
+| `pr-overview` | Triage up to 10 open PRs at once in my review style: one line each, with a call (review, ask first, redirect, close, not ready) |
+| `pr-review` | In-depth review of one PR in my review style: a private verdict plus a draft review and inline comments to edit and post (read-only) |
 | `refactor-pr-check` | Checklist for preparing or reviewing a refactor PR — faithful, minimal, reviewable, verified |
 | `writing-style` | Technical writing style guide for editing prose |
 
 `/discuss`, `/pr-rebuttal`, `/sync-upstream`, `fast-mlx`, `no-ai-slop`, `ponytail`,
-`refactor-pr-check` and `writing-style` set `disable-model-invocation: true`: they run only
+`pr-overview`, `pr-review`, `refactor-pr-check` and `writing-style` set `disable-model-invocation: true`: they run only
 when called by name.
 
 ### Global config (repo root)
